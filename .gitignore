@@ -1,0 +1,7 @@
+# 이 PC 전용 설정
+.mcp.json
+.claude/
+# 다른 사람의 저장소와 예시 파일
+room-3d-demo/
+/scene.sog
+__pycache__/
